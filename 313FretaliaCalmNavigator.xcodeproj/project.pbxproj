@@ -1,0 +1,670 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		037F6B13BDD6C5E2C821A302 /* FeedbackHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42FC98D75DFA340D1AA03D7A /* FeedbackHelper.swift */; };
+		070C9DDA406657C5469E482F /* CollectionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC8A4DF3F26609CE07BBDB8C /* CollectionsView.swift */; };
+		0EDAB542D5D4E1C2874907A5 /* AchievementBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = E48F39134EA507B4EBE657FD /* AchievementBanner.swift */; };
+		1892335F3C2FF4EF37DFBC0A /* FloatingActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = C003BBBE3BF7A5E14FAEF627 /* FloatingActionButton.swift */; };
+		1A7D3DCAED7A1219A145D8D3 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D8F96772FBFF45B556FF372 /* MainTabView.swift */; };
+		273FA9CD226EF00222C9FA4C /* EmptyArt.png in Resources */ = {isa = PBXBuildFile; fileRef = 492CD9E008DA63227CD4D24B /* EmptyArt.png */; };
+		2FC0A52912347833EE4530DF /* ScreenBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46A5EE5CBC1760905CF25780 /* ScreenBackground.swift */; };
+		33C5F0B6CCB62B643E158DF2 /* FeatureExtras.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21134C8A6BB1AAC00111031B /* FeatureExtras.swift */; };
+		50C5862C903A08E10E620ED4 /* KeyboardDismiss.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB3C08511BA290819DBE8C4A /* KeyboardDismiss.swift */; };
+		6443DAFB7698854FE93DEDC0 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7087525B62579362EF8632B0 /* OnboardingView.swift */; };
+		703DBF16B4D878C4F7D6F7B1 /* SuccessCheck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CA296C87CF3E439C2F81850 /* SuccessCheck.swift */; };
+		7089310762D1BA7715689CB2 /* BannerMosaic.png in Resources */ = {isa = PBXBuildFile; fileRef = 253EA79CA397489386CE2357 /* BannerMosaic.png */; };
+		721A5B01FA818BD863840343 /* MosaicEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8AF9208E7DC6171858841BB /* MosaicEditorSheet.swift */; };
+		7331CB8151AD66AF9943A100 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8B49B167B536DB2473042E60 /* Assets.xcassets */; };
+		74748BE38C16EE960D34CFCC /* CustomTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAB3642146FE919508159EC9 /* CustomTabBar.swift */; };
+		76F3373B1B3B1E8D4652065E /* DecorBadge.png in Resources */ = {isa = PBXBuildFile; fileRef = 8AF7A383EB4C14F49897FD19 /* DecorBadge.png */; };
+		78C27861D48A4EC5AF0C8DD0 /* CaptionsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63171219B51F628290A9E0B8 /* CaptionsListView.swift */; };
+		7F620E3E86DAC0142D6C2B2E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31ED646C6A3F42EE696306F /* AppDelegate.swift */; };
+		8368629211281DF793B5AFD8 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0353C1E389780974DA8367 /* StatsView.swift */; };
+		83725C14D7A1EF988DFCBBC5 /* CaptionEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5911EE4402B31948163238F3 /* CaptionEditorSheet.swift */; };
+		9906B6440AE84ED131B85167 /* CompareMosaicsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAF15C27226529809A088D64 /* CompareMosaicsView.swift */; };
+		9F3504ED67E01E59E32D97A1 /* MosaicListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 087A2BCF29221CD1F84A3BB8 /* MosaicListView.swift */; };
+		A3EB79529081EA5D32163881 /* MosaicDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11B00AD4F8031D3ECFD209E4 /* MosaicDetailView.swift */; };
+		AFC61945D35E688D197A04BD /* AppTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F0EAF90CA74FEDA5DF93FD /* AppTab.swift */; };
+		BABF764797D72A942A49257A /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 643B8E0122A40488352639CE /* AchievementsView.swift */; };
+		BCC0570780A2BEE8E5BA0B6E /* CardViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E76457D5E7D06BD59D7869 /* CardViews.swift */; };
+		C695956F29C3F12BA7EA66D8 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C518CBFA35A37EFEB8525FE /* SettingsView.swift */; };
+		CB073F884493B43622E399D9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26D4F821694A058A25EB911D /* ContentView.swift */; };
+		CBC3632B55B0D6D6BBD1DAC8 /* AppDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB9F0296F2FEA1748E1ADDA /* AppDataStore.swift */; };
+		D4336E121667F39F30702A68 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DF74E3647C0864C045765D0 /* SceneDelegate.swift */; };
+		D92BEEFD44AFD1651B56C9C8 /* AppLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = A88742669EB9B3A747DFFAA9 /* AppLink.swift */; };
+		DB632507F01336728A9E88C1 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 694513F237A035D8CE0B0DB2 /* LaunchScreen.storyboard */; };
+		DC4EAD57A088638992CDBCC4 /* MoodTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C2582A3700E4A0835123DD9 /* MoodTag.swift */; };
+		DE9C796AE504B7C13E49680C /* Caption.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85F352C16CE368CD7340B3F8 /* Caption.swift */; };
+		E3427D2065BA5BB61E6CBA6C /* HeroBackground.png in Resources */ = {isa = PBXBuildFile; fileRef = 53B2B3BAE6405E083B939D7B /* HeroBackground.png */; };
+		E98336FEBD05ED15F30A67D3 /* ShakeEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71F1E6D90F339B9725FE6887 /* ShakeEffect.swift */; };
+		FEEDFC106C3D9F32A8AF5CD4 /* MemoryEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8AF174AAE4B4AA080A718BE /* MemoryEntry.swift */; };
+		FEF356CFAC7D34FCBA6C9795 /* CollectionItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3DE3EBBD89A6BA8083CC7FE /* CollectionItem.swift */; };
+		FF226BAF4239445489A8E6F3 /* AchievementDefinition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 511B4BEE1D8DB8A89D88617A /* AchievementDefinition.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03F0EAF90CA74FEDA5DF93FD /* AppTab.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppTab.swift; sourceTree = "<group>"; };
+		087A2BCF29221CD1F84A3BB8 /* MosaicListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MosaicListView.swift; sourceTree = "<group>"; };
+		0C2582A3700E4A0835123DD9 /* MoodTag.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MoodTag.swift; sourceTree = "<group>"; };
+		0C6D9624980360654B814694 /* Pods-313FretaliaCalmNavigator.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-313FretaliaCalmNavigator.debug.xcconfig"; path = "Target Support Files/Pods-313FretaliaCalmNavigator/Pods-313FretaliaCalmNavigator.debug.xcconfig"; sourceTree = "<group>"; };
+		0FB9F0296F2FEA1748E1ADDA /* AppDataStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDataStore.swift; sourceTree = "<group>"; };
+		11B00AD4F8031D3ECFD209E4 /* MosaicDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MosaicDetailView.swift; sourceTree = "<group>"; };
+		1C518CBFA35A37EFEB8525FE /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1D8F96772FBFF45B556FF372 /* MainTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		21134C8A6BB1AAC00111031B /* FeatureExtras.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FeatureExtras.swift; sourceTree = "<group>"; };
+		21E76457D5E7D06BD59D7869 /* CardViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CardViews.swift; sourceTree = "<group>"; };
+		253EA79CA397489386CE2357 /* BannerMosaic.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = BannerMosaic.png; sourceTree = "<group>"; };
+		26D4F821694A058A25EB911D /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		337DA51A47E17353F8461AE8 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3DF74E3647C0864C045765D0 /* SceneDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		42FC98D75DFA340D1AA03D7A /* FeedbackHelper.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FeedbackHelper.swift; sourceTree = "<group>"; };
+		46A5EE5CBC1760905CF25780 /* ScreenBackground.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ScreenBackground.swift; sourceTree = "<group>"; };
+		492CD9E008DA63227CD4D24B /* EmptyArt.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = EmptyArt.png; sourceTree = "<group>"; };
+		5024646B3179A2DED620249F /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		511B4BEE1D8DB8A89D88617A /* AchievementDefinition.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AchievementDefinition.swift; sourceTree = "<group>"; };
+		53B2B3BAE6405E083B939D7B /* HeroBackground.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = HeroBackground.png; sourceTree = "<group>"; };
+		5911EE4402B31948163238F3 /* CaptionEditorSheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CaptionEditorSheet.swift; sourceTree = "<group>"; };
+		63171219B51F628290A9E0B8 /* CaptionsListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CaptionsListView.swift; sourceTree = "<group>"; };
+		643B8E0122A40488352639CE /* AchievementsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		694513F237A035D8CE0B0DB2 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		7087525B62579362EF8632B0 /* OnboardingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		71F1E6D90F339B9725FE6887 /* ShakeEffect.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShakeEffect.swift; sourceTree = "<group>"; };
+		7CA296C87CF3E439C2F81850 /* SuccessCheck.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SuccessCheck.swift; sourceTree = "<group>"; };
+		85F352C16CE368CD7340B3F8 /* Caption.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Caption.swift; sourceTree = "<group>"; };
+		8AF7A383EB4C14F49897FD19 /* DecorBadge.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = DecorBadge.png; sourceTree = "<group>"; };
+		8B49B167B536DB2473042E60 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		997071AC11D12E594F523710 /* 313FretaliaCalmNavigator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 313FretaliaCalmNavigator.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A87AE0E72710D90B26C8A64A /* Pods-313FretaliaCalmNavigator.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-313FretaliaCalmNavigator.release.xcconfig"; path = "Target Support Files/Pods-313FretaliaCalmNavigator/Pods-313FretaliaCalmNavigator.release.xcconfig"; sourceTree = "<group>"; };
+		A88742669EB9B3A747DFFAA9 /* AppLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppLink.swift; sourceTree = "<group>"; };
+		AB0353C1E389780974DA8367 /* StatsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		B8AF174AAE4B4AA080A718BE /* MemoryEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MemoryEntry.swift; sourceTree = "<group>"; };
+		BB3C08511BA290819DBE8C4A /* KeyboardDismiss.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyboardDismiss.swift; sourceTree = "<group>"; };
+		C003BBBE3BF7A5E14FAEF627 /* FloatingActionButton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FloatingActionButton.swift; sourceTree = "<group>"; };
+		C31ED646C6A3F42EE696306F /* AppDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C8AF9208E7DC6171858841BB /* MosaicEditorSheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MosaicEditorSheet.swift; sourceTree = "<group>"; };
+		CAF15C27226529809A088D64 /* CompareMosaicsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CompareMosaicsView.swift; sourceTree = "<group>"; };
+		D3DE3EBBD89A6BA8083CC7FE /* CollectionItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CollectionItem.swift; sourceTree = "<group>"; };
+		DC8A4DF3F26609CE07BBDB8C /* CollectionsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CollectionsView.swift; sourceTree = "<group>"; };
+		E48F39134EA507B4EBE657FD /* AchievementBanner.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AchievementBanner.swift; sourceTree = "<group>"; };
+		EAB3642146FE919508159EC9 /* CustomTabBar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CustomTabBar.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		48423CC675AA76149020C9EB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0B527F8B96BA872F87359E07 /* DecorBadge.imageset */ = {
+			isa = PBXGroup;
+			children = (
+				8AF7A383EB4C14F49897FD19 /* DecorBadge.png */,
+			);
+			path = DecorBadge.imageset;
+			sourceTree = "<group>";
+		};
+		11FE2D7C1B1654B5DFF2769C /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				643B8E0122A40488352639CE /* AchievementsView.swift */,
+				AB0353C1E389780974DA8367 /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		33A3F0ACB930B37BEBD0661E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0FB9F0296F2FEA1748E1ADDA /* AppDataStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		413F9AD1489F828D8C167853 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				997071AC11D12E594F523710 /* 313FretaliaCalmNavigator.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		58CD03825F8F648E7A136739 /* HeroBackground.imageset */ = {
+			isa = PBXGroup;
+			children = (
+				53B2B3BAE6405E083B939D7B /* HeroBackground.png */,
+			);
+			path = HeroBackground.imageset;
+			sourceTree = "<group>";
+		};
+		59E72C8B8B6B4DAA0BB61E28 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				A87AE0E72710D90B26C8A64A /* Pods-313FretaliaCalmNavigator.release.xcconfig */,
+				0C6D9624980360654B814694 /* Pods-313FretaliaCalmNavigator.debug.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		5E96B2FF82E73E914B4AA278 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				5911EE4402B31948163238F3 /* CaptionEditorSheet.swift */,
+				63171219B51F628290A9E0B8 /* CaptionsListView.swift */,
+				DC8A4DF3F26609CE07BBDB8C /* CollectionsView.swift */,
+				11B00AD4F8031D3ECFD209E4 /* MosaicDetailView.swift */,
+				C8AF9208E7DC6171858841BB /* MosaicEditorSheet.swift */,
+				087A2BCF29221CD1F84A3BB8 /* MosaicListView.swift */,
+				CAF15C27226529809A088D64 /* CompareMosaicsView.swift */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		619AFB0B99F35B58034748BD /* EmptyArt.imageset */ = {
+			isa = PBXGroup;
+			children = (
+				492CD9E008DA63227CD4D24B /* EmptyArt.png */,
+			);
+			path = EmptyArt.imageset;
+			sourceTree = "<group>";
+		};
+		6B93F3BC5A255BDFF2F7C327 /* Assets.xcassets */ = {
+			isa = PBXGroup;
+			children = (
+				8E482EFB3512CDF86CE75DAB /* BannerMosaic.imageset */,
+				0B527F8B96BA872F87359E07 /* DecorBadge.imageset */,
+				619AFB0B99F35B58034748BD /* EmptyArt.imageset */,
+				58CD03825F8F648E7A136739 /* HeroBackground.imageset */,
+			);
+			path = Assets.xcassets;
+			sourceTree = "<group>";
+		};
+		745460A52861C311CA073F8D /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				337DA51A47E17353F8461AE8 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		7C5DB98312A186A83BC51279 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				511B4BEE1D8DB8A89D88617A /* AchievementDefinition.swift */,
+				03F0EAF90CA74FEDA5DF93FD /* AppTab.swift */,
+				85F352C16CE368CD7340B3F8 /* Caption.swift */,
+				D3DE3EBBD89A6BA8083CC7FE /* CollectionItem.swift */,
+				B8AF174AAE4B4AA080A718BE /* MemoryEntry.swift */,
+				0C2582A3700E4A0835123DD9 /* MoodTag.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7CF4A1D761B6BF7133F62257 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				26D4F821694A058A25EB911D /* ContentView.swift */,
+				5E96B2FF82E73E914B4AA278 /* Features */,
+				1D8F96772FBFF45B556FF372 /* MainTabView.swift */,
+				B5936A8C2853972C4E30509B /* Onboarding */,
+				D878ABAA27DA23F596E511EB /* Settings */,
+				11FE2D7C1B1654B5DFF2769C /* Stats */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7E5253EA107065E247CDE573 /* 313FretaliaCalmNavigator */ = {
+			isa = PBXGroup;
+			children = (
+				CEEBA2198C59B9A0A92421D8 /* App */,
+				8CF4407DDC70EB1BDF44C8BB /* Components */,
+				7C5DB98312A186A83BC51279 /* Models */,
+				33A3F0ACB930B37BEBD0661E /* Services */,
+				FA04F8B4B21FE961346ED6F6 /* Utilities */,
+				7CF4A1D761B6BF7133F62257 /* Views */,
+				5024646B3179A2DED620249F /* Info.plist */,
+				8B49B167B536DB2473042E60 /* Assets.xcassets */,
+				93C30B442AB1D7EB89C153C5 /* Base.lproj */,
+				6B93F3BC5A255BDFF2F7C327 /* Assets.xcassets */,
+			);
+			path = 313FretaliaCalmNavigator;
+			sourceTree = "<group>";
+		};
+		8CF4407DDC70EB1BDF44C8BB /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				E48F39134EA507B4EBE657FD /* AchievementBanner.swift */,
+				21E76457D5E7D06BD59D7869 /* CardViews.swift */,
+				EAB3642146FE919508159EC9 /* CustomTabBar.swift */,
+				C003BBBE3BF7A5E14FAEF627 /* FloatingActionButton.swift */,
+				46A5EE5CBC1760905CF25780 /* ScreenBackground.swift */,
+				71F1E6D90F339B9725FE6887 /* ShakeEffect.swift */,
+				7CA296C87CF3E439C2F81850 /* SuccessCheck.swift */,
+				21134C8A6BB1AAC00111031B /* FeatureExtras.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		8E482EFB3512CDF86CE75DAB /* BannerMosaic.imageset */ = {
+			isa = PBXGroup;
+			children = (
+				253EA79CA397489386CE2357 /* BannerMosaic.png */,
+			);
+			path = BannerMosaic.imageset;
+			sourceTree = "<group>";
+		};
+		93C30B442AB1D7EB89C153C5 /* Base.lproj */ = {
+			isa = PBXGroup;
+			children = (
+				694513F237A035D8CE0B0DB2 /* LaunchScreen.storyboard */,
+			);
+			path = Base.lproj;
+			sourceTree = "<group>";
+		};
+		B5936A8C2853972C4E30509B /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				7087525B62579362EF8632B0 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		B992700087D513CBB4BE95C2 = {
+			isa = PBXGroup;
+			children = (
+				413F9AD1489F828D8C167853 /* Products */,
+				FDAE5AED9C89776C33434771 /* Frameworks */,
+				7E5253EA107065E247CDE573 /* 313FretaliaCalmNavigator */,
+				59E72C8B8B6B4DAA0BB61E28 /* Pods */,
+			);
+			sourceTree = "<group>";
+		};
+		CEEBA2198C59B9A0A92421D8 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C31ED646C6A3F42EE696306F /* AppDelegate.swift */,
+				3DF74E3647C0864C045765D0 /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D878ABAA27DA23F596E511EB /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				1C518CBFA35A37EFEB8525FE /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		FA04F8B4B21FE961346ED6F6 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A88742669EB9B3A747DFFAA9 /* AppLink.swift */,
+				42FC98D75DFA340D1AA03D7A /* FeedbackHelper.swift */,
+				BB3C08511BA290819DBE8C4A /* KeyboardDismiss.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		FDAE5AED9C89776C33434771 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				745460A52861C311CA073F8D /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8CA528AA9FBAFD3E54684E6B /* 313FretaliaCalmNavigator */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C2BA2C24CBA4B5AAB6FA1ED4 /* Build configuration list for PBXNativeTarget "313FretaliaCalmNavigator" */;
+			buildPhases = (
+				D460D09E75CEAF891A6694C6 /* [CP] Check Pods Manifest.lock */,
+				EA3FBE8415A04B6499B9CBB2 /* Sources */,
+				48423CC675AA76149020C9EB /* Frameworks */,
+				A24CEA5E392E3A884F681411 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = 313FretaliaCalmNavigator;
+			productName = 313FretaliaCalmNavigator;
+			productReference = 997071AC11D12E594F523710 /* 313FretaliaCalmNavigator.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B5F66F03EE192D3A14119062 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 5B866611361D020FCB1CE729 /* Build configuration list for PBXProject "313FretaliaCalmNavigator" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B992700087D513CBB4BE95C2;
+			productRefGroup = 413F9AD1489F828D8C167853 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8CA528AA9FBAFD3E54684E6B /* 313FretaliaCalmNavigator */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A24CEA5E392E3A884F681411 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7331CB8151AD66AF9943A100 /* Assets.xcassets in Resources */,
+				DB632507F01336728A9E88C1 /* LaunchScreen.storyboard in Resources */,
+				7089310762D1BA7715689CB2 /* BannerMosaic.png in Resources */,
+				76F3373B1B3B1E8D4652065E /* DecorBadge.png in Resources */,
+				273FA9CD226EF00222C9FA4C /* EmptyArt.png in Resources */,
+				E3427D2065BA5BB61E6CBA6C /* HeroBackground.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		D460D09E75CEAF891A6694C6 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-313FretaliaCalmNavigator-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EA3FBE8415A04B6499B9CBB2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F620E3E86DAC0142D6C2B2E /* AppDelegate.swift in Sources */,
+				D4336E121667F39F30702A68 /* SceneDelegate.swift in Sources */,
+				0EDAB542D5D4E1C2874907A5 /* AchievementBanner.swift in Sources */,
+				BCC0570780A2BEE8E5BA0B6E /* CardViews.swift in Sources */,
+				74748BE38C16EE960D34CFCC /* CustomTabBar.swift in Sources */,
+				1892335F3C2FF4EF37DFBC0A /* FloatingActionButton.swift in Sources */,
+				2FC0A52912347833EE4530DF /* ScreenBackground.swift in Sources */,
+				E98336FEBD05ED15F30A67D3 /* ShakeEffect.swift in Sources */,
+				703DBF16B4D878C4F7D6F7B1 /* SuccessCheck.swift in Sources */,
+				FF226BAF4239445489A8E6F3 /* AchievementDefinition.swift in Sources */,
+				AFC61945D35E688D197A04BD /* AppTab.swift in Sources */,
+				DE9C796AE504B7C13E49680C /* Caption.swift in Sources */,
+				FEF356CFAC7D34FCBA6C9795 /* CollectionItem.swift in Sources */,
+				FEEDFC106C3D9F32A8AF5CD4 /* MemoryEntry.swift in Sources */,
+				CBC3632B55B0D6D6BBD1DAC8 /* AppDataStore.swift in Sources */,
+				D92BEEFD44AFD1651B56C9C8 /* AppLink.swift in Sources */,
+				037F6B13BDD6C5E2C821A302 /* FeedbackHelper.swift in Sources */,
+				CB073F884493B43622E399D9 /* ContentView.swift in Sources */,
+				83725C14D7A1EF988DFCBBC5 /* CaptionEditorSheet.swift in Sources */,
+				78C27861D48A4EC5AF0C8DD0 /* CaptionsListView.swift in Sources */,
+				070C9DDA406657C5469E482F /* CollectionsView.swift in Sources */,
+				A3EB79529081EA5D32163881 /* MosaicDetailView.swift in Sources */,
+				721A5B01FA818BD863840343 /* MosaicEditorSheet.swift in Sources */,
+				9F3504ED67E01E59E32D97A1 /* MosaicListView.swift in Sources */,
+				1A7D3DCAED7A1219A145D8D3 /* MainTabView.swift in Sources */,
+				6443DAFB7698854FE93DEDC0 /* OnboardingView.swift in Sources */,
+				C695956F29C3F12BA7EA66D8 /* SettingsView.swift in Sources */,
+				BABF764797D72A942A49257A /* AchievementsView.swift in Sources */,
+				8368629211281DF793B5AFD8 /* StatsView.swift in Sources */,
+				50C5862C903A08E10E620ED4 /* KeyboardDismiss.swift in Sources */,
+				DC4EAD57A088638992CDBCC4 /* MoodTag.swift in Sources */,
+				33C5F0B6CCB62B643E158DF2 /* FeatureExtras.swift in Sources */,
+				9906B6440AE84ED131B85167 /* CompareMosaicsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		37F5B3225B2082E599CB91AD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5037AB1B26E98E6AFE45B3D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6DEAC0B283DEB2AF386A57CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A87AE0E72710D90B26C8A64A /* Pods-313FretaliaCalmNavigator.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = 313FretaliaCalmNavigator/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Fretalia Calm Navigator";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bra.fr7t9l38c0lmn3v1g9t9r;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		786876D0F3285312580702A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0C6D9624980360654B814694 /* Pods-313FretaliaCalmNavigator.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = 313FretaliaCalmNavigator/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Fretalia Calm Navigator";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bra.fr7t9l38c0lmn3v1g9t9r;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5B866611361D020FCB1CE729 /* Build configuration list for PBXProject "313FretaliaCalmNavigator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37F5B3225B2082E599CB91AD /* Debug */,
+				5037AB1B26E98E6AFE45B3D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C2BA2C24CBA4B5AAB6FA1ED4 /* Build configuration list for PBXNativeTarget "313FretaliaCalmNavigator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DEAC0B283DEB2AF386A57CD /* Release */,
+				786876D0F3285312580702A4 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B5F66F03EE192D3A14119062 /* Project object */;
+}
